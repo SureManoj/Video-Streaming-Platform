@@ -242,23 +242,4 @@ This project demonstrates proficiency in:
 - **Scalability**: Auto-scaling and load balancing
 - **Monitoring**: CloudWatch and performance optimization
 
-## 👨‍💻 Author
 
-**Avinash Reddy Thipparthi**
-- AWS Community Builder
-- Docker Captain  
-- Cloud Architect with 14+ years experience
-- 7 AWS Certifications
-- LinkedIn: [linkedin.com/in/avizway](https://linkedin.com/in/avizway)
-
-## 📄 License
-
-This project is created for educational purposes as part of AWS capstone training at Aviz Academy.
-
-## 🤝 Contributing
-
-This is an educational project. For suggestions or improvements, please reach out through the Aviz Academy platform.
-
----
-
-*Empowering Cloud Innovators - One Student at a Time* 🚀
