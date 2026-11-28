@@ -208,13 +208,6 @@ Deployment script that:
 - **ELB Metrics**: Load balancer health and performance
 - **Custom Metrics**: Application-specific monitoring
 
-## 🚀 CI/CD Pipeline
-
-### Pipeline Stages
-1. **Source**: GitHub repository integration
-2. **Build**: Static content validation (optional)
-3. **Deploy**: Automated deployment to EC2 instances
-4. **Post-Deploy**: Health checks and validation
 
 ### Deployment Process
 ```bash
