@@ -1,4 +1,3 @@
-# Aviz Academy - AWS & DevOps Learning Platform
 
 A comprehensive 3-tier web application built for AWS capstone project, featuring user management, video streaming via CloudFront, and automated CI/CD deployment.
 
