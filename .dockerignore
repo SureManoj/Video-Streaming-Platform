@@ -1,0 +1,9 @@
+.DS_Store
+.git
+.gitignore
+README.md
+database_setup.sql
+script.sh
+capstone.png
+Dockerfile
+.dockerignore
