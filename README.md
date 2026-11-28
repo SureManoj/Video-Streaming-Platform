@@ -1,5 +1,5 @@
 
-A comprehensive 3-tier web application built for AWS capstone project, featuring user management, video streaming via CloudFront, and automated CI/CD deployment.
+A comprehensive 3-tier web application built for AWS capstone project, featuring user management, video streaming via CloudFront
 
 ## 🏗️ Architecture Overview
 
@@ -42,7 +42,7 @@ A comprehensive 3-tier web application built for AWS capstone project, featuring
 - **CloudFront**: Global content delivery network
 - **Application Load Balancer**: High availability and SSL termination
 - **Auto Scaling Group**: Dynamic capacity management
-- **CodePipeline**: Automated CI/CD deployment
+
 
 ### Security Features
 - **SQL Injection Prevention**: Prepared statements and input validation
@@ -191,12 +191,7 @@ Deployment script that:
 - **Database Privileges**: Limited user permissions
 - **Error Handling**: Prevents information disclosure
 
-### Recommended Enhancements
-- **WAF Integration**: Add AWS WAF for additional protection
-- **Rate Limiting**: Implement request throttling
-- **Environment Variables**: Move secrets to AWS Systems Manager
-- **Audit Logging**: Enable CloudTrail for compliance
-- **Backup Strategy**: Automated RDS snapshots
+
 
 ## 📊 Performance Optimization
 
