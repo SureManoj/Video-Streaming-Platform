@@ -1,0 +1,16 @@
+aws_region          = "ap-south-1"
+project_name        = "video-platform"
+instance_type       = "t3.micro"
+db_instance_class   = "db.t3.micro"
+db_name             = "videodb"
+db_username         = "dbadmin"
+
+# Optional: existing EC2 key pair and your public IP for SSH to the jump server.
+# Prefer Session Manager; leave both empty if using SSM.
+key_pair_name   = ""
+ssh_allowed_cidr = ""
+
+# Optional. Supply an ACM certificate ARN in ap-south-1 to enable HTTPS on the ALB.
+certificate_arn = ""
+
+# Set the password securely through TF_VAR_db_password rather than storing it here.
